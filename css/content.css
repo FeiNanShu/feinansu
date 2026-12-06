@@ -225,6 +225,7 @@
 #top-bar div.mobile-top-bar > ul > li > ul > li > a {
   position: relative;
   overflow: hidden;
+  isolation: isolate;
 }
 #top-bar div.mobile-top-bar > ul > li > ul > li > a::before {
   content: "";
