@@ -240,6 +240,7 @@ body div.rate-box-with-credit-button .creditButton:hover {
   content: "i";
   font-family: var(--ap-body-font);
   font-size: 14px;
+  font-weight: 700;
   line-height: 1;
 }
 #page-content div.rate-box-with-credit-button .creditButton p a:hover {
