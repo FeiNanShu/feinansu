@@ -1,3 +1,49 @@
+#page-content .forum-breadcrumbs {
+  color: rgb(var(--ap-gray-m));
+  font-size: 0.85em;
+  line-height: 1.7;
+  padding-bottom: 0.5em;
+  margin-bottom: 0.6em;
+  border-bottom: 2px solid rgb(var(--ap-light-m));
+}
+#page-content .forum-breadcrumbs a {
+  color: rgb(var(--ap-link-a));
+}
+#page-content .description-block.well {
+  box-sizing: border-box;
+  background-color: rgb(var(--ap-white-m));
+  border: 2px solid rgb(var(--ap-light-m));
+  border-left: 4px solid rgb(var(--ap-dark-a));
+  border-radius: 2px;
+  box-shadow: none;
+  color: rgb(var(--ap-black-m));
+  font-size: 0.9em;
+  line-height: 1.7;
+  text-align: left;
+  padding: 0.5em 0.8em;
+  margin: 0 0 0.7em 0;
+}
+#page-content .description-block.well .statistics {
+  color: rgb(var(--ap-gray-m));
+  font-size: 0.9em;
+  line-height: 1.7;
+}
+#page-content .description-block.well .rss-icon img {
+  width: 14px;
+  height: 14px;
+  vertical-align: middle;
+}
+#page-content .description-block.well a {
+  color: rgb(var(--ap-link-a));
+}
+#page-content .forum-thread-box > .options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35em;
+  margin: 0 0 0.6em 0;
+  padding: 0;
+}
 #page-content .post-container {
   margin-bottom: 0.8em;
 }
@@ -109,6 +155,7 @@
   margin-right: 0.3em;
 }
 #page-content .post-container .btn,
+#page-content .forum-thread-box > .options .btn,
 #page-content #new-post-form .btn,
 #page-content #new-thread-form .btn {
   display: inline-flex;
@@ -130,6 +177,7 @@
   box-shadow: none;
 }
 #page-content .post-container .btn:hover,
+#page-content .forum-thread-box > .options .btn:hover,
 #page-content #new-post-form .btn:hover,
 #page-content #new-thread-form .btn:hover {
   background-color: rgb(var(--ap-pale-m));
@@ -137,6 +185,7 @@
   color: rgb(var(--ap-dark-a));
 }
 #page-content .post-container .btn-primary,
+#page-content .forum-thread-box > .options .btn-primary,
 #page-content #new-post-form .btn-primary,
 #page-content #new-thread-form .btn-primary {
   background-color: rgb(var(--ap-dark-a));
@@ -144,6 +193,7 @@
   color: rgb(var(--ap-white-m));
 }
 #page-content .post-container .btn-primary:hover,
+#page-content .forum-thread-box > .options .btn-primary:hover,
 #page-content #new-post-form .btn-primary:hover,
 #page-content #new-thread-form .btn-primary:hover {
   background-color: rgb(var(--ap-top-light-a));
