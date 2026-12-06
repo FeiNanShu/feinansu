@@ -636,3 +636,12 @@ a:visited {
   background: rgb(var(--ap-white-m));
   border: 2px solid rgba(var(--ap-light-m), 1);
 }
+.sd-container {
+  --sd-text: var(--ap-white-m);
+  --sd-symbol: var(--ap-white-m);
+}
+#page-content .sd-container .top-text p,
+#page-content .sd-container .bottom-text p {
+  color: rgb(var(--ap-white-m));
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
