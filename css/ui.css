@@ -56,7 +56,8 @@ button:disabled {
   cursor: pointer;
   transition: background .15s, color .15s, border-color .15s;
 }
-.btn-primary:hover {
+.btn-primary:hover,
+.btn-primary:visited {
   background: rgb(var(--ap-btn-save-bg-hover));
   color: rgb(var(--ap-btn-save-text));
 }
@@ -78,7 +79,8 @@ button:disabled {
   cursor: pointer;
   transition: background .15s, color .15s, border-color .15s;
 }
-.btn-danger:hover {
+.btn-danger:hover,
+.btn-danger:visited {
   background: rgb(var(--ap-link-hover-a));
   color: rgb(var(--ap-white-m));
 }
@@ -100,7 +102,8 @@ button:disabled {
   cursor: pointer;
   transition: background .15s, color .15s, border-color .15s;
 }
-.btn-info:hover {
+.btn-info:hover,
+.btn-info:visited {
   background: rgb(var(--ap-medium-a));
   color: rgb(var(--ap-white-m));
 }
@@ -414,6 +417,10 @@ button:disabled {
 .owindow > .content table {
   width: 100%;
   border-collapse: collapse;
+}
+.owindow .content > div:last-child a.btn,
+.owindow .content > div:last-child a.btn:visited {
+  color: rgb(var(--ap-white-m));
 }
 .owindow .button-bar {
   display: flex;
