@@ -1,6 +1,14 @@
 #page-content .post-container {
   margin-bottom: 0.8em;
 }
+#page-content .post-container .post-container {
+  margin-left: 1em;
+  padding-left: 0.6em;
+  border-left: 2px solid rgb(var(--ap-light-m));
+}
+#page-content .post-container .post-container .post-container {
+  margin-left: 0.8em;
+}
 #page-content .post-container .post {
   box-sizing: border-box;
   overflow: hidden;
@@ -108,7 +116,7 @@
   justify-content: center;
   box-sizing: border-box;
   height: auto;
-  background: rgb(var(--ap-white-m));
+  background-color: rgb(var(--ap-white-m));
   border: 2px solid rgb(var(--ap-light-m));
   border-radius: 2px;
   color: rgb(var(--ap-black-m));
@@ -124,35 +132,35 @@
 #page-content .post-container .btn:hover,
 #page-content #new-post-form .btn:hover,
 #page-content #new-thread-form .btn:hover {
-  background: rgb(var(--ap-pale-m));
+  background-color: rgb(var(--ap-pale-m));
   border-color: rgb(var(--ap-medium-a));
   color: rgb(var(--ap-dark-a));
 }
 #page-content .post-container .btn-primary,
 #page-content #new-post-form .btn-primary,
 #page-content #new-thread-form .btn-primary {
-  background: rgb(var(--ap-dark-a));
+  background-color: rgb(var(--ap-dark-a));
   border-color: rgb(var(--ap-dark-a));
   color: rgb(var(--ap-white-m));
 }
 #page-content .post-container .btn-primary:hover,
 #page-content #new-post-form .btn-primary:hover,
 #page-content #new-thread-form .btn-primary:hover {
-  background: rgb(var(--ap-top-light-a));
+  background-color: rgb(var(--ap-top-light-a));
   border-color: rgb(var(--ap-top-light-a));
   color: rgb(var(--ap-white-m));
 }
 #page-content .post-container .btn-danger,
 #page-content #new-post-form .btn-danger,
 #page-content #new-thread-form .btn-danger {
-  background: rgb(var(--ap-white-m));
+  background-color: rgb(var(--ap-white-m));
   border-color: rgb(var(--ap-light-m));
   color: rgb(var(--ap-link-a));
 }
 #page-content .post-container .btn-danger:hover,
 #page-content #new-post-form .btn-danger:hover,
 #page-content #new-thread-form .btn-danger:hover {
-  background: rgb(var(--ap-link-a));
+  background-color: rgb(var(--ap-link-a));
   border-color: rgb(var(--ap-link-a));
   color: rgb(var(--ap-white-m));
 }
@@ -164,7 +172,7 @@
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
-  background: rgb(var(--ap-dark-a));
+  background-color: rgb(var(--ap-dark-a));
   border: 2px solid rgb(var(--ap-dark-a));
   border-radius: 2px;
   color: rgb(var(--ap-white-m));
@@ -175,7 +183,7 @@
   text-decoration: none;
 }
 #page-content #new-post-button:hover {
-  background: rgb(var(--ap-top-light-a));
+  background-color: rgb(var(--ap-top-light-a));
   border-color: rgb(var(--ap-top-light-a));
   color: rgb(var(--ap-white-m));
 }
@@ -184,9 +192,13 @@
   box-sizing: border-box;
   margin: 0.8em 0;
 }
+#page-content #new-post-form-container {
+  padding-left: 0.6em;
+  border-left: 2px solid rgb(var(--ap-dark-a));
+}
 #page-content #new-post-div.well {
   box-sizing: border-box;
-  background: rgb(var(--ap-pale-m));
+  background-color: rgb(var(--ap-pale-m));
   border: 2px solid rgb(var(--ap-light-m));
   border-radius: 2px;
   box-shadow: none;
@@ -195,7 +207,7 @@
 }
 #page-content #np-editor-title {
   display: block;
-  border-left: 0.3em solid rgb(var(--ap-dark-a));
+  border-left: 4px solid rgb(var(--ap-dark-a));
   color: rgb(var(--ap-dark-a));
   font-size: 1em;
   font-weight: 700;
@@ -206,7 +218,7 @@
 #page-content #new-post-preview-div > h1,
 #page-content #message-preview > h1 {
   box-sizing: border-box;
-  background: rgb(var(--ap-dark-a));
+  background-color: rgb(var(--ap-dark-a));
   border-radius: 2px;
   color: rgb(var(--ap-white-m));
   font-size: 1em;
@@ -243,7 +255,7 @@
   box-sizing: border-box;
   width: 100%;
   max-width: 100%;
-  background: rgb(var(--ap-white-m));
+  background-color: rgb(var(--ap-white-m));
   border: 2px solid rgb(var(--ap-light-m));
   border-radius: 2px;
   color: rgb(var(--ap-black-m));
@@ -261,7 +273,6 @@
 #page-content #np-text:focus,
 #page-content #post-edit:focus,
 #page-content #thread-description:focus {
-  background: rgb(var(--ap-white-m));
   border-color: rgb(var(--ap-medium-a));
 }
 #page-content #np-text,
@@ -276,25 +287,25 @@
 #page-content .wd-editor-toolbar-panel {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.2em;
   box-sizing: border-box;
-  background: rgb(var(--ap-pale-m));
+  background-color: rgb(var(--ap-pale-m));
   border: 2px solid rgb(var(--ap-light-m));
   border-radius: 2px;
-  padding: 0.3em 0.4em;
+  padding: 0.25em 0.35em;
   margin: 0.4em 0;
 }
 #page-content .wd-editor-toolbar-panel > div {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 0.15em;
+  align-items: center;
+  gap: 0.2em;
 }
 #page-content .wd-editor-toolbar-panel ul {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.15em;
   margin: 0;
   padding: 0;
@@ -306,32 +317,31 @@
   list-style: none;
 }
 #page-content .wd-editor-toolbar-panel a[class*="weditor-"] {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: inline-block;
   box-sizing: border-box;
-  background: rgb(var(--ap-white-m));
+  width: 22px;
+  height: 22px;
+  background-color: rgb(var(--ap-white-m));
   border: 1px solid rgb(var(--ap-light-m));
   border-radius: 2px;
-  color: rgb(var(--ap-black-m));
-  font-size: 0.78em;
-  font-weight: 600;
-  line-height: 1.6;
-  padding: 0 0.45em;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
   text-decoration: none;
-  white-space: nowrap;
+  vertical-align: middle;
 }
 #page-content .wd-editor-toolbar-panel a[class*="weditor-"]:hover {
-  background: rgb(var(--ap-medium-a));
-  border-color: rgb(var(--ap-dark-a));
-  color: rgb(var(--ap-white-m));
+  background-color: rgb(var(--ap-pale-m));
+  border-color: rgb(var(--ap-medium-a));
 }
 #page-content .wd-editor-toolbar-panel li.hseparator {
-  align-self: center;
   width: 2px;
   height: 1.1em;
   margin: 0 0.25em;
-  background: rgb(var(--ap-light-m));
+  background-color: rgb(var(--ap-light-m));
 }
 #page-content .change-textarea-size,
 #page-content .edit-help-34,
@@ -360,7 +370,7 @@
 }
 #page-content .description.well {
   box-sizing: border-box;
-  background: rgb(var(--ap-pale-m));
+  background-color: rgb(var(--ap-pale-m));
   border: 2px solid rgb(var(--ap-light-m));
   border-radius: 2px;
   box-shadow: none;
@@ -372,7 +382,7 @@
 }
 #page-content .error-block {
   box-sizing: border-box;
-  background: rgba(var(--ap-link-a), 0.08);
+  background-color: rgba(var(--ap-link-a), 0.08);
   border: 2px solid rgb(var(--ap-link-a));
   border-radius: 2px;
   color: rgb(var(--ap-link-a));
@@ -395,6 +405,13 @@
   vertical-align: middle;
 }
 @media only screen and (max-width: 768px) {
+  #page-content .post-container .post-container {
+    margin-left: 0.5em;
+    padding-left: 0.35em;
+  }
+  #page-content .post-container .post-container .post-container {
+    margin-left: 0.3em;
+  }
   #page-content #new-post-div.well {
     padding: 0.5em;
   }
@@ -417,6 +434,7 @@
     padding-right: 0.6em;
   }
   #page-content .wd-editor-toolbar-panel a[class*="weditor-"] {
-    font-size: 0.72em;
+    width: 20px;
+    height: 20px;
   }
 }
