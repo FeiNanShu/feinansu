@@ -20,10 +20,12 @@
   font-size: 0.9em;
   line-height: 1.7;
   text-align: left;
-  padding: 0.5em 0.8em;
+  padding: 0.6em 0.9em;
   margin: 0 0 0.7em 0;
 }
 #page-content .description-block.well .statistics {
+  float: none;
+  text-align: left;
   color: rgb(var(--ap-gray-m));
   font-size: 0.9em;
   line-height: 1.7;
