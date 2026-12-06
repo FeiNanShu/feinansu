@@ -20,17 +20,28 @@
 #page-content .post-container .post .long > .head .title {
   order: 1;
   flex: 1 1 auto;
-  color: rgb(var(--ap-black-m));
+  color: rgb(var(--ap-dark-a));
   font-weight: 700;
   font-size: 1.05em;
   line-height: 1.4;
 }
+#page-content .post-container .post .long > .head .title::before {
+  content: "";
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-width: 0.4em 0 0.4em 0.65em;
+  border-style: solid;
+  border-color: transparent transparent transparent rgb(var(--ap-dark-a));
+  margin-right: 0.45em;
+  vertical-align: 0.03em;
+}
 #page-content .post-container .post .long > .head .title a {
-  color: rgb(var(--ap-black-m));
+  color: rgb(var(--ap-dark-a));
   text-decoration: none;
 }
 #page-content .post-container .post .long > .head .title a:hover {
-  color: rgb(var(--ap-dark-a));
+  color: rgb(var(--ap-black-m));
 }
 #page-content .post-container .post .long > .head > .options {
   order: 2;
@@ -85,7 +96,7 @@
   padding: 0.45em 0.8em;
 }
 #page-content .post-container .post .short .title {
-  color: rgb(var(--ap-black-m));
+  color: rgb(var(--ap-dark-a));
   font-weight: 700;
   margin-right: 0.3em;
 }
@@ -184,11 +195,25 @@
 }
 #page-content #np-editor-title {
   display: block;
-  color: rgb(var(--ap-black-m));
+  border-left: 0.3em solid rgb(var(--ap-dark-a));
+  color: rgb(var(--ap-dark-a));
   font-size: 1em;
   font-weight: 700;
   line-height: 1.6;
+  padding-left: 0.5em;
   margin-bottom: 0.3em;
+}
+#page-content #new-post-preview-div > h1,
+#page-content #message-preview > h1 {
+  box-sizing: border-box;
+  background: rgb(var(--ap-dark-a));
+  border-radius: 2px;
+  color: rgb(var(--ap-white-m));
+  font-size: 1em;
+  font-weight: 700;
+  line-height: 1.6;
+  padding: 0.4em 0.8em;
+  margin: 0 0 0.6em 0;
 }
 #page-content #new-thread-form table.form {
   width: 100%;
@@ -206,6 +231,7 @@
 }
 #page-content #new-thread-form table.form td:first-child {
   width: 7.5em;
+  color: rgb(var(--ap-dark-a));
   font-weight: 700;
   white-space: nowrap;
 }
