@@ -415,8 +415,11 @@ button:disabled {
   width: 100%;
   border-collapse: collapse;
 }
+.owindow .content > div:last-child > div {
+  float: none;
+}
 .owindow .content > div:last-child a.btn {
-  display: inline;
+  display: block;
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -425,9 +428,8 @@ button:disabled {
   font-family: var(--ap-body-font);
   font-size: 15px;
   font-weight: bold;
-  line-height: 1.7;
+  line-height: 1.8;
   text-decoration: none;
-  white-space: normal;
   cursor: pointer;
 }
 .owindow .content > div:last-child a.btn:hover {
