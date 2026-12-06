@@ -1,21 +1,21 @@
 :root {
   --logo-image: url("../image/jjjj.svg");
 
-  --ap-white-m: 252, 253, 255;
-  --ap-pale-m: 232, 245, 252;
-  --ap-light-m: 164, 193, 215;
-  --ap-gray-m: 58, 82, 108;
-  --ap-black-m: 18, 35, 55;
+  --ap-white-m: 7,9,12;
+  --ap-pale-m: 12,15,19;
+  --ap-light-m: 26,31,39;
+  --ap-gray-m: 30,36,46;
+  --ap-black-m: 230,234,241;
 
-  --ap-bright-a: 173, 227, 255;
-  --ap-pale-a: 205, 239, 255;
-  --ap-medium-a: 70, 145, 220;
-  --ap-dark-a: 27, 100, 191;
-  --ap-top-light-a: 78, 154, 245;
+  --ap-bright-a: 96,152,228;
+  --ap-pale-a: 10,20,34;
+  --ap-medium-a: 11,22,38;
+  --ap-dark-a: 9,18,32;
+  --ap-top-light-a: 17,36,62;
 
-  --ap-link-a: 230, 23, 68;
-  --ap-link-hover-a: 187, 0, 34;
-  --ap-link-visited-a: 150, 24, 43;
+  --ap-link-a: 236,86,110;
+  --ap-link-hover-a: 255,132,152;
+  --ap-link-visited-a: 178,92,120;
 
   --ap-swatch-topmenu-border: var(--ap-medium-a);
   --ap-background-gradient-distance: 0rem;
