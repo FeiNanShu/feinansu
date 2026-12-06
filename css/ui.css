@@ -349,7 +349,7 @@ button:disabled {
    font-weight: bold;
 }
 .heading p {
-   margin: 0;
+  margin: 0;
 }
 #side-bar .menu-item p{font-size:0}
 #side-bar .menu-item a{white-space:nowrap;font-size:16px;margin:0 .3em}
@@ -415,27 +415,23 @@ button:disabled {
   width: 100%;
   border-collapse: collapse;
 }
+.owindow .content > div:last-child {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding-bottom: 40px;
+}
 .owindow .content > div:last-child > div {
-  float: none;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  margin: 0;
 }
 .owindow .content > div:last-child a.btn {
-  display: block;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: none;
-  color: rgb(var(--ap-link-a));
-  font-family: var(--ap-body-font);
-  font-size: 15px;
-  font-weight: bold;
-  line-height: 1.8;
-  text-decoration: none;
-  cursor: pointer;
-}
-.owindow .content > div:last-child a.btn:hover {
-  background: none;
-  color: rgb(var(--ap-link-hover-a));
-  text-decoration: none;
+  display: inline-flex;
+  margin: 0;
 }
 .owindow .button-bar {
   display: flex;
