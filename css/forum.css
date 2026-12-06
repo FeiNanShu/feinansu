@@ -1,0 +1,396 @@
+#page-content .post-container {
+  margin-bottom: 0.8em;
+}
+#page-content .post-container .post {
+  box-sizing: border-box;
+  overflow: hidden;
+  background: rgb(var(--ap-white-m));
+  border: 2px solid rgb(var(--ap-light-m));
+  border-radius: 2px;
+}
+#page-content .post-container .post .long > .head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4em;
+  background: rgb(var(--ap-pale-m));
+  border-bottom: 2px solid rgb(var(--ap-light-m));
+  padding: 0.45em 0.8em;
+}
+#page-content .post-container .post .long > .head .title {
+  order: 1;
+  flex: 1 1 auto;
+  color: rgb(var(--ap-black-m));
+  font-weight: 700;
+  font-size: 1.05em;
+  line-height: 1.4;
+}
+#page-content .post-container .post .long > .head .title a {
+  color: rgb(var(--ap-black-m));
+  text-decoration: none;
+}
+#page-content .post-container .post .long > .head .title a:hover {
+  color: rgb(var(--ap-dark-a));
+}
+#page-content .post-container .post .long > .head > .options {
+  order: 2;
+  margin: 0;
+  padding: 0;
+}
+#page-content .post-container .post .long > .head .info {
+  order: 3;
+  flex: 0 0 100%;
+  color: rgb(var(--ap-gray-m));
+  font-size: 0.85em;
+  line-height: 1.6;
+}
+#page-content .post-container .post .long > .content {
+  color: rgb(var(--ap-black-m));
+  line-height: 1.6;
+  padding: 0.8em 0.9em;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+#page-content .post-container .post .long > .content > :first-child {
+  margin-top: 0;
+}
+#page-content .post-container .post .long > .content > :last-child {
+  margin-bottom: 0;
+}
+#page-content .post-container .post .signature {
+  color: rgb(var(--ap-gray-m));
+  font-size: 0.85em;
+  line-height: 1.6;
+  padding: 0 0.9em 0.7em 0.9em;
+}
+#page-content .post-container .post .signature .signature-separator {
+  width: 100%;
+  border: 0;
+  border-top: 2px solid rgb(var(--ap-light-m));
+  margin: 0 0 0.5em 0;
+}
+#page-content .post-container .post .long > .options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35em;
+  margin: 0;
+  padding: 0 0.9em 0.8em 0.9em;
+}
+#page-content .post-container .post .short {
+  background: rgb(var(--ap-pale-m));
+  color: rgb(var(--ap-gray-m));
+  font-size: 0.9em;
+  line-height: 1.6;
+  padding: 0.45em 0.8em;
+}
+#page-content .post-container .post .short .title {
+  color: rgb(var(--ap-black-m));
+  font-weight: 700;
+  margin-right: 0.3em;
+}
+#page-content .post-container .btn,
+#page-content #new-post-form .btn,
+#page-content #new-thread-form .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: auto;
+  background: rgb(var(--ap-white-m));
+  border: 2px solid rgb(var(--ap-light-m));
+  border-radius: 2px;
+  color: rgb(var(--ap-black-m));
+  font-size: 0.85em;
+  font-weight: 700;
+  line-height: 1.6;
+  padding: 0.15em 0.8em;
+  margin: 0;
+  text-decoration: none;
+  text-shadow: none;
+  box-shadow: none;
+}
+#page-content .post-container .btn:hover,
+#page-content #new-post-form .btn:hover,
+#page-content #new-thread-form .btn:hover {
+  background: rgb(var(--ap-pale-m));
+  border-color: rgb(var(--ap-medium-a));
+  color: rgb(var(--ap-dark-a));
+}
+#page-content .post-container .btn-primary,
+#page-content #new-post-form .btn-primary,
+#page-content #new-thread-form .btn-primary {
+  background: rgb(var(--ap-dark-a));
+  border-color: rgb(var(--ap-dark-a));
+  color: rgb(var(--ap-white-m));
+}
+#page-content .post-container .btn-primary:hover,
+#page-content #new-post-form .btn-primary:hover,
+#page-content #new-thread-form .btn-primary:hover {
+  background: rgb(var(--ap-top-light-a));
+  border-color: rgb(var(--ap-top-light-a));
+  color: rgb(var(--ap-white-m));
+}
+#page-content .post-container .btn-danger,
+#page-content #new-post-form .btn-danger,
+#page-content #new-thread-form .btn-danger {
+  background: rgb(var(--ap-white-m));
+  border-color: rgb(var(--ap-light-m));
+  color: rgb(var(--ap-link-a));
+}
+#page-content .post-container .btn-danger:hover,
+#page-content #new-post-form .btn-danger:hover,
+#page-content #new-thread-form .btn-danger:hover {
+  background: rgb(var(--ap-link-a));
+  border-color: rgb(var(--ap-link-a));
+  color: rgb(var(--ap-white-m));
+}
+#page-content .new-post {
+  margin: 0.8em 0;
+}
+#page-content #new-post-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background: rgb(var(--ap-dark-a));
+  border: 2px solid rgb(var(--ap-dark-a));
+  border-radius: 2px;
+  color: rgb(var(--ap-white-m));
+  font-size: 0.95em;
+  font-weight: 700;
+  line-height: 1.6;
+  padding: 0.3em 1.2em;
+  text-decoration: none;
+}
+#page-content #new-post-button:hover {
+  background: rgb(var(--ap-top-light-a));
+  border-color: rgb(var(--ap-top-light-a));
+  color: rgb(var(--ap-white-m));
+}
+#page-content #new-post-form-container,
+#page-content #new-thread-form {
+  box-sizing: border-box;
+  margin: 0.8em 0;
+}
+#page-content #new-post-div.well {
+  box-sizing: border-box;
+  background: rgb(var(--ap-pale-m));
+  border: 2px solid rgb(var(--ap-light-m));
+  border-radius: 2px;
+  box-shadow: none;
+  padding: 0.8em;
+  margin: 0.8em 0;
+}
+#page-content #np-editor-title {
+  display: block;
+  color: rgb(var(--ap-black-m));
+  font-size: 1em;
+  font-weight: 700;
+  line-height: 1.6;
+  margin-bottom: 0.3em;
+}
+#page-content #new-thread-form table.form {
+  width: 100%;
+  margin: 0 0 0.4em 0;
+  border-spacing: 0;
+  border-collapse: collapse;
+}
+#page-content #new-thread-form table.form td {
+  border: 0;
+  color: rgb(var(--ap-black-m));
+  font-size: 0.95em;
+  line-height: 1.6;
+  padding: 0.3em 0.4em;
+  vertical-align: top;
+}
+#page-content #new-thread-form table.form td:first-child {
+  width: 7.5em;
+  font-weight: 700;
+  white-space: nowrap;
+}
+#page-content #np-title,
+#page-content #new-thread-form input.text,
+#page-content #np-text,
+#page-content #post-edit,
+#page-content #thread-description {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  background: rgb(var(--ap-white-m));
+  border: 2px solid rgb(var(--ap-light-m));
+  border-radius: 2px;
+  color: rgb(var(--ap-black-m));
+  font-family: var(--ap-body-font);
+  font-size: 0.95em;
+  font-weight: 400;
+  line-height: 1.6;
+  padding: 0.35em 0.6em;
+  margin: 0;
+  box-shadow: none;
+  outline: none;
+}
+#page-content #np-title:focus,
+#page-content #new-thread-form input.text:focus,
+#page-content #np-text:focus,
+#page-content #post-edit:focus,
+#page-content #thread-description:focus {
+  background: rgb(var(--ap-white-m));
+  border-color: rgb(var(--ap-medium-a));
+}
+#page-content #np-text,
+#page-content #post-edit {
+  min-height: 14em;
+  resize: vertical;
+}
+#page-content #thread-description {
+  min-height: 4em;
+  resize: vertical;
+}
+#page-content .wd-editor-toolbar-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.2em;
+  box-sizing: border-box;
+  background: rgb(var(--ap-pale-m));
+  border: 2px solid rgb(var(--ap-light-m));
+  border-radius: 2px;
+  padding: 0.3em 0.4em;
+  margin: 0.4em 0;
+}
+#page-content .wd-editor-toolbar-panel > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.15em;
+}
+#page-content .wd-editor-toolbar-panel ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.15em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#page-content .wd-editor-toolbar-panel li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#page-content .wd-editor-toolbar-panel a[class*="weditor-"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background: rgb(var(--ap-white-m));
+  border: 1px solid rgb(var(--ap-light-m));
+  border-radius: 2px;
+  color: rgb(var(--ap-black-m));
+  font-size: 0.78em;
+  font-weight: 600;
+  line-height: 1.6;
+  padding: 0 0.45em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+#page-content .wd-editor-toolbar-panel a[class*="weditor-"]:hover {
+  background: rgb(var(--ap-medium-a));
+  border-color: rgb(var(--ap-dark-a));
+  color: rgb(var(--ap-white-m));
+}
+#page-content .wd-editor-toolbar-panel li.hseparator {
+  align-self: center;
+  width: 2px;
+  height: 1.1em;
+  margin: 0 0.25em;
+  background: rgb(var(--ap-light-m));
+}
+#page-content .change-textarea-size,
+#page-content .edit-help-34,
+#page-content #desc-charleft,
+#page-content #new-thread-form .sub {
+  color: rgb(var(--ap-gray-m));
+  font-size: 0.8em;
+  line-height: 1.6;
+  margin-top: 0.3em;
+}
+#page-content .change-textarea-size a {
+  color: rgb(var(--ap-link-a));
+  margin-right: 0.5em;
+}
+#page-content .edit-help-34 a {
+  color: rgb(var(--ap-link-a));
+}
+#page-content .buttons.alignleft {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35em;
+  margin: 0.6em 0 0 0;
+  padding: 0;
+  text-align: left;
+}
+#page-content .description.well {
+  box-sizing: border-box;
+  background: rgb(var(--ap-pale-m));
+  border: 2px solid rgb(var(--ap-light-m));
+  border-radius: 2px;
+  box-shadow: none;
+  color: rgb(var(--ap-black-m));
+  font-size: 0.95em;
+  line-height: 1.6;
+  padding: 0.5em 0.8em;
+  margin: 0 0 0.7em 0;
+}
+#page-content .error-block {
+  box-sizing: border-box;
+  background: rgba(var(--ap-link-a), 0.08);
+  border: 2px solid rgb(var(--ap-link-a));
+  border-radius: 2px;
+  color: rgb(var(--ap-link-a));
+  font-size: 0.95em;
+  line-height: 1.6;
+  padding: 0.5em 0.8em;
+  margin: 0.6em 0;
+}
+#page-content .error-block .title {
+  font-weight: 700;
+  margin-bottom: 0.2em;
+}
+#page-content #message-preview-wrapper {
+  margin: 0.8em 0;
+}
+#page-content .printuser img.small {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+@media only screen and (max-width: 768px) {
+  #page-content #new-post-div.well {
+    padding: 0.5em;
+  }
+  #page-content #new-thread-form table.form td,
+  #page-content #new-thread-form table.form td:first-child {
+    display: block;
+    width: 100%;
+    white-space: normal;
+    padding: 0.1em 0;
+  }
+  #page-content #np-text,
+  #page-content #post-edit {
+    min-height: 10em;
+  }
+  #page-content .post-container .post .long > .head,
+  #page-content .post-container .post .long > .content,
+  #page-content .post-container .post .signature,
+  #page-content .post-container .post .long > .options {
+    padding-left: 0.6em;
+    padding-right: 0.6em;
+  }
+  #page-content .wd-editor-toolbar-panel a[class*="weditor-"] {
+    font-size: 0.72em;
+  }
+}
