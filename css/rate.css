@@ -237,9 +237,6 @@ body div.rate-box-with-credit-button .creditButton:hover {
   color: rgb(var(--ap-gray-m));
   text-decoration: none;
 }
-#page-content div.rate-box-with-credit-button .creditButton p a::before {
-  content: none !important;
-}
 #page-content div.rate-box-with-credit-button .creditButton p a:hover {
   color: rgb(var(--ap-white-m));
   background: rgb(var(--ap-medium-a));
