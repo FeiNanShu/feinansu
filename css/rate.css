@@ -230,15 +230,15 @@ body div.rate-box-with-credit-button .creditButton:hover {
   border: 0;
   border-left: 1px solid rgb(var(--ap-light-m));
   background: transparent;
-  font-family: FontAwesome;
+  font-family: var(--ap-body-font);
   font-size: 14px;
   line-height: 1;
   color: rgb(var(--ap-gray-m));
   text-decoration: none;
 }
 #page-content div.rate-box-with-credit-button .creditButton p a::before {
-  content: "\f05a";
-  font-family: FontAwesome;
+  content: "i";
+  font-family: var(--ap-body-font);
   font-size: 14px;
   line-height: 1;
 }
