@@ -325,18 +325,36 @@ button:disabled {
   #edit-page-form {
     padding: 8px;
   }
-  #edit-page-form table.form,
-  #edit-page-form table.edit-page-bottomtable {
+  #edit-page-form table.form {
     width: 100%;
   }
-  #edit-page-form table.form td,
-  #edit-page-form table.edit-page-bottomtable td {
+  #edit-page-form table.form td {
     display: block;
     width: 100%;
     padding: 3px 0;
   }
+  #edit-page-form table.edit-page-bottomtable {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  #edit-page-form table.edit-page-bottomtable tbody,
+  #edit-page-form table.edit-page-bottomtable tr {
+    display: block;
+    width: auto;
+  }
+  #edit-page-form table.edit-page-bottomtable td {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 3px 0;
+  }
   #edit-page-comments {
     width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
     min-height: 64px;
   }
   #edit-page-form .alert.alert-info {
@@ -370,6 +388,7 @@ button:disabled {
     white-space: normal;
     text-align: center;
     justify-content: center;
+    box-sizing: border-box;
   }
   #page-content .btn-mini,
   #page-content .btn-xs,
@@ -384,12 +403,41 @@ button:disabled {
     white-space: normal;
     text-align: center;
   }
+  .owindow .content > div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    width: 100%;
+  }
+  .owindow .content > div:last-child > div {
+    float: none;
+    flex: 1 1 calc(50% - 3px);
+    margin: 0;
+  }
+  .owindow .content > div:last-child > div a.btn {
+    width: 100%;
+    margin: 0;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+  .owindow .content > div:last-child > a.btn {
+    flex: 1 1 calc(50% - 3px);
+    width: auto;
+    margin: 0;
+    padding: 6px 4px;
+    font-size: 13px;
+    white-space: normal;
+    justify-content: center;
+    box-sizing: border-box;
+  }
 }
 @media only screen and (max-width: 380px) {
   #edit-page-form .buttons input.btn,
   #page-content .buttons > .btn,
   #page-content .buttons > a.btn,
-  #page-content .btn-group > .btn {
+  #page-content .btn-group > .btn,
+  .owindow .content > div:last-child > div,
+  .owindow .content > div:last-child > a.btn {
     flex: 1 1 100%;
   }
 }
