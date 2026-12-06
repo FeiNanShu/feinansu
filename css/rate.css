@@ -39,7 +39,7 @@ body div.page-rate-widget-box .rate-points {
   box-sizing: border-box;
   padding: 0 12px;
   background: rgb(var(--ap-dark-a));
-  color: rgb(var(--ap-black-m));
+  color: rgb(var(--ap-white-m));
   border: 0;
   border-right: 1px solid rgb(var(--ap-dark-a));
   font-size: 13px;
@@ -50,7 +50,7 @@ body div.page-rate-widget-box .rate-points {
 }
 body div.page-rate-widget-box .rate-points .number {
   margin-left: 4px;
-  color: rgb(var(--ap-black-m));
+  color: rgb(var(--ap-white-m));
   font-size: 15px;
   font-weight: 900;
   text-decoration: none;
@@ -93,7 +93,7 @@ body div.page-rate-widget-box .cancel a {
 body div.page-rate-widget-box .rateup a:hover,
 body div.page-rate-widget-box .ratedown a:hover,
 body div.page-rate-widget-box .cancel a:hover {
-  color: rgb(var(--ap-black-m));
+  color: rgb(var(--ap-white-m));
   text-decoration: none;
 }
 body div.page-rate-widget-box .rateup a::before {
@@ -129,7 +129,7 @@ body div.page-rate-widget-box .rateup a:active,
 body div.page-rate-widget-box .ratedown a:active,
 body div.page-rate-widget-box .cancel a:active {
   background: rgb(var(--ap-dark-a));
-  color: rgb(var(--ap-black-m));
+  color: rgb(var(--ap-white-m));
   text-decoration: none;
 }
 body div.rate-box-with-credit-button .creditButton {
