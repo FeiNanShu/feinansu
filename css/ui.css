@@ -415,6 +415,26 @@ button:disabled {
   width: 100%;
   border-collapse: collapse;
 }
+.owindow .content > div:last-child a.btn {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: rgb(var(--ap-link-a));
+  font-family: var(--ap-body-font);
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 1.7;
+  text-decoration: none;
+  white-space: normal;
+  cursor: pointer;
+}
+.owindow .content > div:last-child a.btn:hover {
+  background: none;
+  color: rgb(var(--ap-link-hover-a));
+  text-decoration: none;
+}
 .owindow .button-bar {
   display: flex;
   justify-content: flex-end;
