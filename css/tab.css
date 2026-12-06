@@ -58,7 +58,7 @@
   border-color: rgb(var(--ap-dark-a));
 }
 #page-content .yui-navset .yui-nav li.selected a {
-  color: rgb(var(--ap-white-m));
+  color: rgb(var(--ap-black-m));
 }
 #page-content .yui-navset .yui-content {
   margin: 0;
