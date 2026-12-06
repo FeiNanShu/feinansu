@@ -251,6 +251,7 @@ body div.rate-box-with-credit-button .creditButton:hover {
   background: rgb(var(--ap-pale-m));
 }
 #u-credit-view .modalbox {
+  position: relative;
   background: rgb(var(--ap-white-m));
   border: 2px solid rgb(var(--ap-dark-a));
   border-radius: 2px;
@@ -260,7 +261,7 @@ body div.rate-box-with-credit-button .creditButton:hover {
 #u-credit-view .modalbox > div:first-child {
   background: rgb(var(--ap-medium-a));
   border-bottom: 2px solid rgb(var(--ap-dark-a));
-  padding: 8px 0;
+  padding: 10px 0;
 }
 #u-credit-view .modalbox > div:first-child > h2 {
   color: rgb(var(--ap-white-m));
@@ -272,14 +273,34 @@ body div.rate-box-with-credit-button .creditButton:hover {
   border-top: 2px solid rgb(var(--ap-dark-a));
   margin: 0;
 }
+#u-credit-view .modalbox .close-credits {
+  position: static;
+}
 #u-credit-view .modalbox .close-credits a {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+  background: rgba(var(--ap-dark-a), 0.45);
+  border-radius: 2px;
   color: rgb(var(--ap-white-m));
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 0;
   text-decoration: none;
 }
+#u-credit-view .modalbox .close-credits a::before {
+  content: "\f00d";
+  font-family: FontAwesome;
+  font-size: 12px;
+  line-height: 1;
+}
 #u-credit-view .modalbox .close-credits a:hover {
-  color: rgb(var(--ap-bright-a));
+  background: rgb(var(--ap-dark-a));
+  color: rgb(var(--ap-white-m));
 }
 #u-credit-view .modalbox *::-webkit-scrollbar {
   width: 8px;
