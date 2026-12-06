@@ -38,6 +38,72 @@ button:disabled {
   opacity: 0.55;
   cursor: default;
 }
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 4px 14px;
+  border: 2px solid rgb(var(--ap-btn-save-bg-hover));
+  border-radius: 2px;
+  background: rgb(var(--ap-btn-save-bg));
+  color: rgb(var(--ap-btn-save-text));
+  font-family: var(--ap-body-font);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.btn-primary:hover {
+  background: rgb(var(--ap-btn-save-bg-hover));
+  color: rgb(var(--ap-btn-save-text));
+}
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 4px 14px;
+  border: 2px solid rgb(var(--ap-link-hover-a));
+  border-radius: 2px;
+  background: rgb(var(--ap-link-a));
+  color: rgb(var(--ap-white-m));
+  font-family: var(--ap-body-font);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.btn-danger:hover {
+  background: rgb(var(--ap-link-hover-a));
+  color: rgb(var(--ap-white-m));
+}
+.btn-info {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 4px 14px;
+  border: 2px solid rgb(var(--ap-medium-a));
+  border-radius: 2px;
+  background: rgb(var(--ap-top-light-a));
+  color: rgb(var(--ap-white-m));
+  font-family: var(--ap-body-font);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.btn-info:hover {
+  background: rgb(var(--ap-medium-a));
+  color: rgb(var(--ap-white-m));
+}
 #wd-editor-toolbar-panel > div {
   display: flex;
   flex-wrap: wrap;
