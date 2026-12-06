@@ -319,19 +319,22 @@
 #page-content .wd-editor-toolbar-panel a[class*="weditor-"] {
   display: inline-block;
   box-sizing: border-box;
-  width: 22px;
+  width: auto;
+  min-width: 22px;
   height: 22px;
   background-color: rgb(var(--ap-white-m));
   border: 1px solid rgb(var(--ap-light-m));
   border-radius: 2px;
-  color: transparent;
-  font-size: 0;
-  line-height: 0;
-  padding: 0;
+  color: rgb(var(--ap-black-m));
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 20px;
+  padding: 0 0.25em;
   margin: 0;
-  overflow: hidden;
+  text-align: center;
   text-decoration: none;
   vertical-align: middle;
+  overflow: hidden;
 }
 #page-content .wd-editor-toolbar-panel a[class*="weditor-"]:hover {
   background-color: rgb(var(--ap-pale-m));
@@ -433,8 +436,9 @@
     padding-left: 0.6em;
     padding-right: 0.6em;
   }
-  #page-content .wd-editor-toolbar-panel a[class*="weditor-"] {
-    width: 20px;
-    height: 20px;
+  #page-content #np-title,
+  #page-content #np-text,
+  #page-content #new-thread-form input.text {
+    font-size: 16px;
   }
 }
