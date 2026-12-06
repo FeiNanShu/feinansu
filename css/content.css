@@ -222,11 +222,13 @@
   color: rgb(var(--ap-white-m));
   text-decoration: none;
 }
+#top-bar div.top-bar > ul > li > ul > li > a,
 #top-bar div.mobile-top-bar > ul > li > ul > li > a {
   position: relative;
   overflow: hidden;
   isolation: isolate;
 }
+#top-bar div.top-bar > ul > li > ul > li > a::before,
 #top-bar div.mobile-top-bar > ul > li > ul > li > a::before {
   content: "";
   position: absolute;
@@ -239,6 +241,8 @@
   z-index: -1;
   background-color: rgb(var(--ap-dark-a));
 }
+#top-bar div.top-bar > ul > li > ul > li > a:hover::before,
+#top-bar div.top-bar > ul > li > ul > li > a:active::before,
 #top-bar div.mobile-top-bar > ul > li > ul > li > a:hover::before,
 #top-bar div.mobile-top-bar > ul > li > ul > li > a:active::before {
   left: -5rem;
