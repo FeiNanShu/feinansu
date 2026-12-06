@@ -239,7 +239,7 @@ button:disabled {
   border: 2px solid rgba(var(--ap-light-m), 1);
   border-radius: 2px;
   background: rgb(var(--ap-pale-m));
-  color: rgb(var(--ap-gray-m));
+  color:  rgb(var(--ap-gray-m));
   text-decoration: none;
 }
 #edit-page-form .change-textarea-size a:hover {
@@ -415,24 +415,6 @@ button:disabled {
   width: 100%;
   border-collapse: collapse;
 }
-.owindow .content > div:last-child {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 6px;
-  padding-bottom: 40px;
-}
-.owindow .content > div:last-child > div {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  margin: 0;
-}
-.owindow .content > div:last-child a.btn {
-  display: inline-flex;
-  margin: 0;
-}
 .owindow .button-bar {
   display: flex;
   justify-content: flex-end;
@@ -466,6 +448,27 @@ button:disabled {
 .infobox .button-bar > a:hover {
   background: rgb(var(--ap-dark-a));
   color: rgb(var(--ap-white-m));
+}
+@media only screen and (max-width: 768px) {
+  .owindow .content > div:last-child {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-bottom: 40px;
+  }
+  .owindow .content > div:last-child > div {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    float: none;
+  }
+  .owindow .content > div:last-child a.btn {
+    display: inline-flex;
+    margin: 0;
+  }
 }
 #odialog-hovertips .hovertip,
 .hovertip {
