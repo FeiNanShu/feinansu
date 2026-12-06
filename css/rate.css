@@ -236,8 +236,15 @@ body div.rate-box-with-credit-button .creditButton:hover {
   color: rgb(var(--ap-gray-m));
   text-decoration: none;
 }
+#page-content div.rate-box-with-credit-button .creditButton p a::before {
+  content: "\f05a";
+  font-family: FontAwesome;
+  font-size: 14px;
+  line-height: 1;
+}
 #page-content div.rate-box-with-credit-button .creditButton p a:hover {
-  color: rgb(var(--ap-dark-a));
+  color: rgb(var(--ap-white-m));
+  background: rgb(var(--ap-medium-a));
   text-decoration: none;
 }
 #page-content div.rate-box-with-credit-button .creditButton:hover {
@@ -245,23 +252,45 @@ body div.rate-box-with-credit-button .creditButton:hover {
 }
 #u-credit-view .modalbox {
   background: rgb(var(--ap-white-m));
-  border: 1px solid rgb(var(--ap-black-m));
+  border: 2px solid rgb(var(--ap-dark-a));
   border-radius: 2px;
-  box-shadow: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
 }
 #u-credit-view .modalbox > div:first-child {
-  background: rgb(var(--ap-pale-m));
-  border-bottom: 1px solid rgb(var(--ap-black-m));
+  background: rgb(var(--ap-medium-a));
+  border-bottom: 2px solid rgb(var(--ap-dark-a));
+  padding: 8px 0;
 }
 #u-credit-view .modalbox > div:first-child > h2 {
-  color: rgb(var(--ap-black-m));
+  color: rgb(var(--ap-white-m));
+  font-size: 15px;
+  font-weight: 700;
+}
+#u-credit-view .modalbox > hr {
+  border: 0;
+  border-top: 2px solid rgb(var(--ap-dark-a));
+  margin: 0;
 }
 #u-credit-view .modalbox .close-credits a {
-  color: rgb(var(--ap-gray-m));
+  color: rgb(var(--ap-white-m));
+  font-size: 14px;
+  font-weight: 700;
   text-decoration: none;
 }
 #u-credit-view .modalbox .close-credits a:hover {
-  color: rgb(var(--ap-dark-a));
+  color: rgb(var(--ap-bright-a));
+}
+#u-credit-view .modalbox *::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+#u-credit-view .modalbox *::-webkit-scrollbar-track {
+  background: rgb(var(--ap-pale-m));
+}
+#u-credit-view .modalbox *::-webkit-scrollbar-thumb {
+  background: rgb(var(--ap-light-m));
+  border-radius: 2px;
 }
 #u-credit-view .fader {
   background: rgba(0, 0, 0, 0.5);
