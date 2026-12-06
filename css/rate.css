@@ -158,7 +158,7 @@ body div.rate-box-with-credit-button .creditButton a {
   width: 100%;
   height: 100%;
   color: rgb(var(--ap-gray-m));
-  font-size: 14px;
+  font-size: 0;
   font-weight: 700;
   text-decoration: none;
 }
@@ -231,7 +231,7 @@ body div.rate-box-with-credit-button .creditButton:hover {
   border-left: 1px solid rgb(var(--ap-light-m));
   background: transparent;
   font-family: var(--ap-body-font);
-  font-size: 14px;
+  font-size: 0;
   line-height: 1;
   color: rgb(var(--ap-gray-m));
   text-decoration: none;
