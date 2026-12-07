@@ -396,12 +396,6 @@ a.footnoteref:hover {
   margin: 0.5rem 0 0.5rem 0.25rem;
   box-shadow: 0.05rem 0.1rem 0.3rem rgba(var(--ap-black-m), 0.25);
 }
-#page-content .darkblock a,
-#page-content .dark-styled-quote a {
-  background-color: rgba(var(--ap-white-m), 0.6);
-  border-radius: 2px;
-  padding: 2px 0.6rem;
-}
 #page-content .darkblock hr,
 #page-content .dark-styled-quote hr {
   background-color: rgba(var(--ap-white-m));
