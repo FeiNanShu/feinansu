@@ -644,12 +644,6 @@ div.image-block .image-caption > p {
   padding: 0.01rem 1rem;
   background: rgba(var(--ap-gray-m), 0.6);
 }
-.dark-styled-quote a,
-.darkblock a {
-  padding: 2px 0.6rem;
-  background: rgba(var(--ap-white-m), 0.6);
-  border-radius: 2px;
-}
 .marked {
   border-radius: 90px 20px 120px 40px;
 }
