@@ -31,3 +31,93 @@
 .旋转风室图标_GIF {  background-image:url("https://rooms-image-hosting.wikidot.com/local--files/picture:feinansu/sn.gif");}
 .呆傻_GIF {  background-image:url("https://rooms-image-hosting.wdfiles.com/local--files/picture%3Afeinansu/91D2E9A03A.gif");}
 .震惊_GIF {  background-image:url("https://rooms-image-hosting.wdfiles.com/local--files/picture%3Afeinansu/weqwe.gif");}
+
+:root {
+  --ap-white-m: 253, 250, 240;
+  --ap-pale-m: 249, 240, 212;
+  --ap-light-m: 226, 209, 161;
+  --ap-gray-m: 82, 66, 22;
+  --ap-black-m: 22, 18, 6;
+
+  --ap-bright-a: 250, 232, 160;
+  --ap-pale-a: 253, 245, 210;
+  --ap-medium-a: 214, 160, 22;
+  --ap-dark-a: 164, 116, 6;
+  --ap-top-light-a: 243, 199, 64;
+
+  --ap-link-a: 174, 72, 10;
+  --ap-link-hover-a: 128, 46, 2;
+  --ap-link-visited-a: 138, 86, 32;
+
+  --ap-swatch-topmenu-border: var(--ap-dark-a);
+  --ap-swatch-topmenu-bg-color: var(--ap-gray-m);
+  --ap-btn-save-text: var(--ap-black-m);
+  --ap-btn-plain-bg: var(--ap-white-m);
+  --ap-btn-plain-border: var(--ap-light-m);
+  --ap-btn-plain-text: var(--ap-gray-m);
+  --ui-button-txt: var(--ap-black-m);
+  --ui-button-hover-txt: var(--ap-black-m);
+  --tables-header-txt: var(--ap-black-m);
+  --footer-text-color: var(--ap-black-m);
+  --tables-border: var(--ap-light-m);
+  --blockquote-bg-color: var(--ap-pale-m);
+  --blockquote-border-color: var(--ap-black-m);
+}
+
+body {
+  background-color: rgb(var(--ap-white-m));
+  color: rgb(var(--ap-black-m));
+}
+#header h1 > a::before {
+  color: rgb(var(--ap-black-m));
+  text-shadow: 1px 1px 0 rgba(255, 253, 244, 0.75);
+}
+#login-status,
+#login-status a {
+  color: rgb(var(--ap-black-m));
+}
+#account-topbutton {
+  border-color: rgba(var(--ap-black-m), 0.55);
+  background: rgba(var(--ap-black-m), 0.12);
+}
+#account-topbutton::before {
+  border-top-color: rgb(var(--ap-black-m));
+}
+#account-topbutton:hover {
+  background: rgba(var(--ap-black-m), 0.25);
+  border-color: rgb(var(--ap-black-m));
+}
+#top-bar .top-bar > ul > li > a,
+#top-bar .top-bar > ul > li:hover > a,
+#top-bar .top-bar > ul > li:focus-within > a,
+#top-bar .top-bar > ul > li.sfhover > a {
+  background: rgb(var(--ap-gray-m));
+  color: rgb(var(--ap-white-m));
+}
+#top-bar .top-bar > ul > li:hover > a,
+#top-bar .top-bar > ul > li:focus-within > a,
+#top-bar .top-bar > ul > li.sfhover > a {
+  background: rgb(var(--ap-dark-a));
+}
+#top-bar .top-bar > ul > li > ul > li > a,
+#account-options li > a {
+  color: rgb(var(--ap-black-m));
+}
+#side-bar {
+  background-color: rgb(var(--ap-pale-m));
+}
+#side-bar a {
+  color: rgb(var(--ap-black-m));
+}
+#footer,
+#footer a {
+  color: rgb(var(--ap-black-m));
+}
+#main-content,
+#content-wrap {
+  background: rgb(var(--ap-white-m));
+}
+::selection {
+  background: rgba(var(--ap-medium-a), 0.35);
+  color: rgb(var(--ap-black-m));
+}
