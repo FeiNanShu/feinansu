@@ -1885,7 +1885,7 @@
             }
         }
 
-        & > div[style="background-color: #e5e5ff;"] {
+        & > div[style="background-color: #e7e7e7;"] {
             display: flex;
             flex-shrink: 0;
             flex-direction: column;
@@ -2093,7 +2093,7 @@
                 letter-spacing: 0.1rem;
             }
 
-            & > div[style="background-color: #e5e5ff;"] > div.menu-item > div {
+            & > div[style="background-color: #e7e7e7;"] > div.menu-item > div {
                 grid-template-columns: repeat(3, 1fr);
             }
 

@@ -43,7 +43,7 @@
     --background-gradient-distance: 0rem;
     --gradient-header: linear-gradient(to top,
             rgba(var(--medium-accent)) 0%,
-            rgba(78, 154, 245, 0.90) 100%);
+            rgba(152, 152, 152, 0.90) 100%);
     --diagonal-stripes: linear-gradient(transparent 0);
 
     --rename-option: "记住：堆域用户可以重命名/移动自己创建的页面，但请谨慎使用该功能（最好仅在名称中出现错误时使用）。只有工作人员允许删除页面，包括你自己创建的页面。若需自删，请在页面名称前面加上 deleted: (代表的该页面被删除)前缀，以方便工作人员追踪与核查。";
@@ -102,7 +102,7 @@ div.scpnet-interwiki-wrapper {
 #rename-option-delete {
     &::before {
         content: var(--rename-option);
-        color: rgb(211, 54, 120);
+        color: rgb(117, 117, 117);
         display: block;
     }
 }
@@ -195,7 +195,7 @@ blockquote {
     &>div#u-adult-header {
         font-size: 300%;
         text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.5);
-        color: #901;
+        color: #4a4a4a;
     }
 
     p {
@@ -267,11 +267,11 @@ blockquote {
     --class-omega: 93, 93, 93;
 }
 ::selection {
-    background: rgb(160, 10, 35);
+    background: rgb(79, 79, 79);
     color: rgb(var(--white-monochrome));
 }
 ::-moz-selection {
-    background: rgb(160, 10, 35);
+    background: rgb(79, 79, 79);
     color: rgb(var(--white-monochrome));
 }
 
@@ -332,7 +332,7 @@ background-position:50% -65px;
     color: #333
 }
 .wd-editor-toolbar-btn:hover {
-  background: #b8d0ee;
+  background: #cecece;
 }
 
 /* 标题组 */
@@ -389,7 +389,7 @@ background-position:50% -65px;
 .weditor-bibcite::before { content: "\f02e"; }
 
 .meta-title {
-border-bottom: solid 1px rgb(18, 35, 55);
+border-bottom: solid 1px rgb(34, 34, 34);
 font-weight: normal;
 margin: 0 0 0.6em;
 padding: 0 0 0.25em;
@@ -400,27 +400,27 @@ margin: 0;
 }
 #edit-page-textarea {
   outline: none;
-  border: 1px solid #7799bb;
+  border: 1px solid #969696;
 }
 #edit-page-textarea:focus {
   outline: none;
-  border: 1px solid #3377dd;
+  border: 1px solid #797979;
 }
 #edit-page-summary {
   outline: none;
-  border: 1px solid #7799bb;
+  border: 1px solid #969696;
 }
 #edit-page-summary:focus {
   outline: none;
-  border: 1px solid #3377dd;
+  border: 1px solid #797979;
 }
 #edit-page-title {
   outline: none;
-  border: 1px solid #7799bb;
+  border: 1px solid #969696;
 }
 #edit-page-title:focus {
   outline: none;
-  border: 1px solid #3377dd;
+  border: 1px solid #797979;
 }
 .owindow.owait {
   background-color: rgb(var(--light-gray-monochrome));
@@ -469,7 +469,7 @@ margin: 0;
   display: grid;
   place-items: center;
   font-size: 24px;
-  color: #44bb66;
+  color: #a5a5a5;
   font-weight: bold;
 }
 
