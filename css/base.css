@@ -2,20 +2,20 @@
   --logo-image: url("../image/jjjj.svg");
 
   --ap-white-m: 255, 255, 255;
-  --ap-pale-m: 245, 245, 245;
-  --ap-light-m: 223, 223, 223;
-  --ap-gray-m: 71, 71, 71;
-  --ap-black-m: 22, 22, 22;
+  --ap-pale-m: 255, 246, 199;
+  --ap-light-m: 246, 222, 132;
+  --ap-gray-m: 84, 70, 10;
+  --ap-black-m: 26, 22, 6;
 
-  --ap-bright-a: 238, 238, 238;
-  --ap-pale-a: 248, 248, 248;
-  --ap-medium-a: 205, 205, 205;
-  --ap-dark-a: 179, 179, 179;
-  --ap-top-light-a: 219, 219, 219;
+  --ap-bright-a: 255, 240, 150;
+  --ap-pale-a: 255, 250, 200;
+  --ap-medium-a: 249, 199, 0;
+  --ap-dark-a: 224, 172, 0;
+  --ap-top-light-a: 255, 216, 46;
 
-  --ap-link-a: 117, 117, 117;
-  --ap-link-hover-a: 92, 92, 92;
-  --ap-link-visited-a: 76, 76, 76;
+  --ap-link-a: 230, 23, 68;
+  --ap-link-hover-a: 187, 0, 34;
+  --ap-link-visited-a: 150, 24, 43;
 
   --ap-swatch-topmenu-border: var(--ap-medium-a);
   --ap-background-gradient-distance: 0rem;
@@ -88,13 +88,13 @@
   --footer-bg-color: var(--ap-medium-a);
   --footer-text-color: var(--ap-black-m);
 
-  --lh-red: 106, 106, 106;
-  --lh-blue: 122, 122, 122;
-  --lh-green: 152, 152, 152;
-  --lh-dark-green: 142, 142, 142;
-  --lh-purple: 101, 101, 101;
-  --lh-orange: 153, 153, 153;
-  --lh-yellow: 201, 201, 201;
+  --lh-red: 192, 57, 43;
+  --lh-blue: 41, 128, 185;
+  --lh-green: 39, 174, 96;
+  --lh-dark-green: 22, 160, 133;
+  --lh-purple: 142, 68, 173;
+  --lh-orange: 230, 126, 34;
+  --lh-yellow: 241, 196, 15;
   --lh-highlighter: var(--ap-medium-a);
 }
 body {
