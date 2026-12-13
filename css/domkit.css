@@ -3,13 +3,13 @@
  * 帧内自成一页，只复刻观感，不加载外部字体链
  * ============================================================ */
 :root {
-  --dk-bg: rgb(253, 253, 253);
-  --dk-bg-alt: rgb(243, 243, 243);
-  --dk-ink: rgb(34, 34, 34);
-  --dk-gray: rgb(80, 80, 80);
-  --dk-light: rgb(189, 189, 189);
-  --dk-primary: rgb(219, 219, 219);
-  --dk-line: 0.0625rem solid rgb(34, 34, 34);
+  --dk-bg: rgb(252, 253, 255);
+  --dk-bg-alt: rgb(232, 245, 252);
+  --dk-ink: rgb(18, 35, 55);
+  --dk-gray: rgb(58, 82, 108);
+  --dk-light: rgb(164, 193, 215);
+  --dk-primary: rgb(173, 227, 255);
+  --dk-line: 0.0625rem solid rgb(18, 35, 55);
   --dk-font: Inter, "Noto Sans SC", "Noto Sans TC", Arimo, Verdana, Geneva, sans-serif;
   --dk-mono: "Cascadia Mono", Consolas, "Courier New", monospace;
 }
@@ -78,11 +78,11 @@ code { font-family: var(--dk-mono); font-size: 0.9em; background: var(--dk-bg-al
   color: var(--dk-gray);
   background: transparent;
   border: 0;
-  border-right: 0.0625rem solid rgba(34, 34, 34, 0.15);
+  border-right: 0.0625rem solid rgba(18, 35, 55, 0.15);
   cursor: pointer;
 }
 .dk-tab:last-child { border-right: 0; }
-.dk-tab:hover { color: var(--dk-ink); background: rgba(219, 219, 219, 0.5); }
+.dk-tab:hover { color: var(--dk-ink); background: rgba(173, 227, 255, 0.5); }
 .dk-tab.on {
   color: var(--dk-ink);
   font-weight: 700;
@@ -110,7 +110,7 @@ code { font-family: var(--dk-mono); font-size: 0.9em; background: var(--dk-bg-al
 }
 .dk-kv td {
   padding: 0.22rem 0;
-  border-bottom: 0.0625rem dotted rgba(80, 80, 80, 0.3);
+  border-bottom: 0.0625rem dotted rgba(58, 82, 108, 0.3);
   word-break: break-word;
 }
 .dk-kv tr:last-child td { border-bottom: 0; }
@@ -120,23 +120,23 @@ code { font-family: var(--dk-mono); font-size: 0.9em; background: var(--dk-bg-al
   padding: 0 0.3rem;
   margin: 0.1rem 0.15rem 0.1rem 0;
   font-size: 0.68rem;
-  border: 0.0625rem solid rgba(34, 34, 34, 0.35);
+  border: 0.0625rem solid rgba(18, 35, 55, 0.35);
   background: var(--dk-bg-alt);
 }
 
 .dk-dim { color: var(--dk-gray); font-size: 0.72rem; }
-.dk-warn { color: #6f6f6f; }
+.dk-warn { color: #b3541e; }
 
 .dk-list { list-style: none; margin: 0; padding: 0; }
 .dk-list li {
   padding: 0.3rem 0;
-  border-bottom: 0.0625rem dotted rgba(80, 80, 80, 0.3);
+  border-bottom: 0.0625rem dotted rgba(58, 82, 108, 0.3);
   font-size: 0.75rem;
 }
 .dk-list li:last-child { border-bottom: 0; }
 .dk-cmt { color: var(--dk-gray); font-size: 0.68rem; margin-top: 0.1rem; }
-.dk-up { color: #6b6b6b; font-weight: 700; }
-.dk-down { color: #5d5d5d; font-weight: 700; }
+.dk-up { color: #1f7a44; font-weight: 700; }
+.dk-down { color: #a83232; font-weight: 700; }
 
 .dk-metrics { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.4rem; }
 .dk-metrics > div {
@@ -157,7 +157,7 @@ code { font-family: var(--dk-mono); font-size: 0.9em; background: var(--dk-bg-al
   font-size: 0.75rem;
   margin-bottom: 0.5rem;
 }
-.dk-err { color: #5d5d5d; font-size: 0.75rem; padding: 0.3rem 0; }
+.dk-err { color: #a83232; font-size: 0.75rem; padding: 0.3rem 0; }
 .dk-loading { color: var(--dk-gray); font-size: 0.74rem; padding: 0.4rem 0; }
 .dk-loading::after { content: "▍"; animation: dkblink 1s steps(2) infinite; }
 @keyframes dkblink { 50% { opacity: 0; } }
@@ -239,7 +239,7 @@ code { font-family: var(--dk-mono); font-size: 0.9em; background: var(--dk-bg-al
 .dk-tags { margin-top: 0.3rem; }
 .dk-tagrow { display: flex; align-items: center; gap: 0.4rem; margin: 0.22rem 0; }
 .dk-tagrow .dk-tag { flex: none; width: 5.4em; margin: 0; text-align: center; }
-.dk-bar { flex: 1; height: 0.5rem; background: var(--dk-bg-alt); border: 0.0625rem solid rgba(80, 80, 80, 0.25); }
+.dk-bar { flex: 1; height: 0.5rem; background: var(--dk-bg-alt); border: 0.0625rem solid rgba(58, 82, 108, 0.25); }
 .dk-bar i { display: block; height: 100%; background: var(--dk-primary); border-right: 0.0625rem solid var(--dk-ink); }
 .dk-tagrow .dk-dim { flex: none; width: 2.4em; text-align: right; }
 
