@@ -25,21 +25,21 @@
     --header-font: "ZCOOL KuaiLe", Inter, "Noto Sans SC", "Noto Sans TC", Franklin Gothic Medium, Franklin Gothic, ITC Franklin Gothic, Arial, sans-serif;
     --title-font: Inter, "Noto Sans SC", "Noto Sans TC", Franklin Gothic Medium, Franklin Gothic, ITC Franklin Gothic, Arial, sans-serif;
     --mono-font: Recursive, "Noto Serif SC", "Noto Serif TC", Consolas, monaco, monospace;
-    --white-monochrome: 252, 253, 255;
-    --pale-gray-monochrome: 232, 245, 252;
-    --light-gray-monochrome: 164, 193, 215;
-    --gray-monochrome: 58, 82, 108;
-    --black-monochrome: 18, 35, 55;
+    --white-monochrome: 253, 253, 253;
+    --pale-gray-monochrome: 243, 243, 243;
+    --light-gray-monochrome: 189, 189, 189;
+    --gray-monochrome: 80, 80, 80;
+    --black-monochrome: 34, 34, 34;
 
-    --bright-accent: 173, 227, 255;
-    --medium-accent: 70, 145, 220;
-    --dark-accent: 27, 100, 191;
-    --pale-accent: 205, 239, 255;
+    --bright-accent: 219, 219, 219;
+    --medium-accent: 141, 141, 141;
+    --dark-accent: 101, 101, 101;
+    --pale-accent: 234, 234, 234;
 
     --swatch-topmenu-border-color: var(--medium-accent);
-    --link-color: 230, 23, 68;
-    --hover-link-color: 187, 0, 34;
-    --visited-link-color: 150, 24, 43;
+    --link-color: 117, 117, 117;
+    --hover-link-color: 92, 92, 92;
+    --visited-link-color: 76, 76, 76;
     --background-gradient-distance: 0rem;
     --gradient-header: linear-gradient(to top,
             rgba(var(--medium-accent)) 0%,
@@ -243,28 +243,28 @@ blockquote {
 .sd-container {
     --sd-font: Poppins, Noto Sans SC, Noto Serif SC;
     --sd-font-size: 16px;
-    --sd-background: 30, 48, 75;
+    --sd-background: 47, 47, 47;
     --sd-border: 80, 80, 80;
-    --sd-border-secondary: 24, 88, 190;
-    --sd-border-deadzone: 15, 30, 60;
+    --sd-border-secondary: 93, 93, 93;
+    --sd-border-deadzone: 31, 31, 31;
     --sd-symbol: 80, 80, 80 !important;
     --sd-symbol-secondary: 255, 255, 255;
     --sd-bullets: 80, 80, 80 !important;
     --sd-text: 0, 0, 0;
     --sd-text-secondary: 255, 255, 255;
-    --class-0: 120, 200, 245;
-    --class-1: 95, 170, 230;
-    --class-2: 70, 150, 220;
-    --class-3: 45, 120, 205;
-    --class-4: 24, 88, 190;
-    --class-5: 15, 60, 140;
-    --class-unknown: 30, 48, 75;
-    --class-habitable: 70, 150, 220;
-    --class-deadzone: 15, 30, 60;
-    --class-pending: 140, 180, 220;
-    --class-n-a: 30, 48, 75;
-    --class-amended: 120, 200, 245;
-    --class-omega: 24, 88, 190;
+    --class-0: 191, 191, 191;
+    --class-1: 164, 164, 164;
+    --class-2: 145, 145, 145;
+    --class-3: 119, 119, 119;
+    --class-4: 93, 93, 93;
+    --class-5: 65, 65, 65;
+    --class-unknown: 47, 47, 47;
+    --class-habitable: 145, 145, 145;
+    --class-deadzone: 31, 31, 31;
+    --class-pending: 176, 176, 176;
+    --class-n-a: 47, 47, 47;
+    --class-amended: 191, 191, 191;
+    --class-omega: 93, 93, 93;
 }
 ::selection {
     background: rgb(160, 10, 35);
