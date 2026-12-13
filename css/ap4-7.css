@@ -25,25 +25,25 @@
     --header-font: "ZCOOL KuaiLe", Inter, "Noto Sans SC", "Noto Sans TC", Franklin Gothic Medium, Franklin Gothic, ITC Franklin Gothic, Arial, sans-serif;
     --title-font: Inter, "Noto Sans SC", "Noto Sans TC", Franklin Gothic Medium, Franklin Gothic, ITC Franklin Gothic, Arial, sans-serif;
     --mono-font: Recursive, "Noto Serif SC", "Noto Serif TC", Consolas, monaco, monospace;
-    --white-monochrome: 253, 253, 253;
-    --pale-gray-monochrome: 243, 243, 243;
-    --light-gray-monochrome: 189, 189, 189;
-    --gray-monochrome: 80, 80, 80;
-    --black-monochrome: 34, 34, 34;
+    --white-monochrome: 252, 253, 255;
+    --pale-gray-monochrome: 232, 245, 252;
+    --light-gray-monochrome: 164, 193, 215;
+    --gray-monochrome: 58, 82, 108;
+    --black-monochrome: 18, 35, 55;
 
-    --bright-accent: 219, 219, 219;
-    --medium-accent: 141, 141, 141;
-    --dark-accent: 101, 101, 101;
-    --pale-accent: 234, 234, 234;
+    --bright-accent: 173, 227, 255;
+    --medium-accent: 70, 145, 220;
+    --dark-accent: 27, 100, 191;
+    --pale-accent: 205, 239, 255;
 
     --swatch-topmenu-border-color: var(--medium-accent);
-    --link-color: 117, 117, 117;
-    --hover-link-color: 92, 92, 92;
-    --visited-link-color: 76, 76, 76;
+    --link-color: 230, 23, 68;
+    --hover-link-color: 187, 0, 34;
+    --visited-link-color: 150, 24, 43;
     --background-gradient-distance: 0rem;
     --gradient-header: linear-gradient(to top,
             rgba(var(--medium-accent)) 0%,
-            rgba(152, 152, 152, 0.90) 100%);
+            rgba(78, 154, 245, 0.90) 100%);
     --diagonal-stripes: linear-gradient(transparent 0);
 
     --rename-option: "记住：堆域用户可以重命名/移动自己创建的页面，但请谨慎使用该功能（最好仅在名称中出现错误时使用）。只有工作人员允许删除页面，包括你自己创建的页面。若需自删，请在页面名称前面加上 deleted: (代表的该页面被删除)前缀，以方便工作人员追踪与核查。";
@@ -102,7 +102,7 @@ div.scpnet-interwiki-wrapper {
 #rename-option-delete {
     &::before {
         content: var(--rename-option);
-        color: rgb(117, 117, 117);
+        color: rgb(211, 54, 120);
         display: block;
     }
 }
@@ -195,7 +195,7 @@ blockquote {
     &>div#u-adult-header {
         font-size: 300%;
         text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.5);
-        color: #4a4a4a;
+        color: #901;
     }
 
     p {
@@ -243,35 +243,35 @@ blockquote {
 .sd-container {
     --sd-font: Poppins, Noto Sans SC, Noto Serif SC;
     --sd-font-size: 16px;
-    --sd-background: 47, 47, 47;
+    --sd-background: 30, 48, 75;
     --sd-border: 80, 80, 80;
-    --sd-border-secondary: 93, 93, 93;
-    --sd-border-deadzone: 31, 31, 31;
+    --sd-border-secondary: 24, 88, 190;
+    --sd-border-deadzone: 15, 30, 60;
     --sd-symbol: 80, 80, 80 !important;
     --sd-symbol-secondary: 255, 255, 255;
     --sd-bullets: 80, 80, 80 !important;
     --sd-text: 0, 0, 0;
     --sd-text-secondary: 255, 255, 255;
-    --class-0: 191, 191, 191;
-    --class-1: 164, 164, 164;
-    --class-2: 145, 145, 145;
-    --class-3: 119, 119, 119;
-    --class-4: 93, 93, 93;
-    --class-5: 65, 65, 65;
-    --class-unknown: 47, 47, 47;
-    --class-habitable: 145, 145, 145;
-    --class-deadzone: 31, 31, 31;
-    --class-pending: 176, 176, 176;
-    --class-n-a: 47, 47, 47;
-    --class-amended: 191, 191, 191;
-    --class-omega: 93, 93, 93;
+    --class-0: 120, 200, 245;
+    --class-1: 95, 170, 230;
+    --class-2: 70, 150, 220;
+    --class-3: 45, 120, 205;
+    --class-4: 24, 88, 190;
+    --class-5: 15, 60, 140;
+    --class-unknown: 30, 48, 75;
+    --class-habitable: 70, 150, 220;
+    --class-deadzone: 15, 30, 60;
+    --class-pending: 140, 180, 220;
+    --class-n-a: 30, 48, 75;
+    --class-amended: 120, 200, 245;
+    --class-omega: 24, 88, 190;
 }
 ::selection {
-    background: rgb(79, 79, 79);
+    background: rgb(160, 10, 35);
     color: rgb(var(--white-monochrome));
 }
 ::-moz-selection {
-    background: rgb(79, 79, 79);
+    background: rgb(160, 10, 35);
     color: rgb(var(--white-monochrome));
 }
 
@@ -332,7 +332,7 @@ background-position:50% -65px;
     color: #333
 }
 .wd-editor-toolbar-btn:hover {
-  background: #cecece;
+  background: #b8d0ee;
 }
 
 /* 标题组 */
@@ -389,7 +389,7 @@ background-position:50% -65px;
 .weditor-bibcite::before { content: "\f02e"; }
 
 .meta-title {
-border-bottom: solid 1px rgb(34, 34, 34);
+border-bottom: solid 1px rgb(18, 35, 55);
 font-weight: normal;
 margin: 0 0 0.6em;
 padding: 0 0 0.25em;
@@ -400,27 +400,27 @@ margin: 0;
 }
 #edit-page-textarea {
   outline: none;
-  border: 1px solid #969696;
+  border: 1px solid #7799bb;
 }
 #edit-page-textarea:focus {
   outline: none;
-  border: 1px solid #797979;
+  border: 1px solid #3377dd;
 }
 #edit-page-summary {
   outline: none;
-  border: 1px solid #969696;
+  border: 1px solid #7799bb;
 }
 #edit-page-summary:focus {
   outline: none;
-  border: 1px solid #797979;
+  border: 1px solid #3377dd;
 }
 #edit-page-title {
   outline: none;
-  border: 1px solid #969696;
+  border: 1px solid #7799bb;
 }
 #edit-page-title:focus {
   outline: none;
-  border: 1px solid #797979;
+  border: 1px solid #3377dd;
 }
 .owindow.owait {
   background-color: rgb(var(--light-gray-monochrome));
@@ -469,7 +469,7 @@ margin: 0;
   display: grid;
   place-items: center;
   font-size: 24px;
-  color: #a5a5a5;
+  color: #44bb66;
   font-weight: bold;
 }
 
